@@ -1,0 +1,19 @@
+# macOS / IDE
+.DS_Store
+.idea/
+*.swp
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 个人练习记录（不随仓库分发）
+skills/*/state/records/extra-*.md
+skills/*/state/records/[0-9]*.md
+
+# 自备的第三方版权材料（不随仓库分发）
+真题/
+*.pdf
+*.doc
+*.docx
+.screenshots/
